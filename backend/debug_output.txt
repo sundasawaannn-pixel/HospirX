@@ -1,0 +1,12 @@
+Connected to MongoDB.
+Found 2 doctors.
+Doctor: Ahmed (ahmed.rehman1451q@gmail.com)
+  Roles: doctor
+  Hospital Field: 693b3137dec280ad268a885e
+  -> Linked to Hospital: Ali sher hospital
+---
+Doctor: Ahmed Rehman (ahmed.rehman@gmail.com)
+  Roles: doctor
+  Hospital Field: 693b343d857750e761591a0d
+  -> Linked to Hospital: Test Hospital 1765487677279
+---

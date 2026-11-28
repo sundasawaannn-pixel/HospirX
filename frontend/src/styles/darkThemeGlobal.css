@@ -1,0 +1,568 @@
+/* 
+ * Global Red & Black Theme
+ * Simple, Professional, Modern Design
+ * Color Scheme: #000000 black, #1a1a1a dark cards, #DC2626 red, #FFFFFF white text
+ */
+
+/* ============================
+   Base Document & Body
+   ============================ */
+body,
+html {
+  background: #000000 !important;
+  color: #FFFFFF !important;
+}
+
+/* ============================
+   Container & Page Backgrounds
+   ============================ */
+.container,
+.main-content,
+.content-wrapper,
+.page-wrapper {
+  background: transparent !important;
+}
+
+/* ============================
+   Card Components
+   ============================ */
+.card,
+.dashboard-card,
+.stat-card,
+.appointment-card,
+.hospital-card,
+.doctor-card,
+.patient-card,
+.info-card,
+.data-card,
+.data-card,
+[class*="-card"]:not(.floating-card) {
+  background: #1a1a1a !important;
+  border: 1px solid rgba(220, 38, 38, 0.3) !important;
+  box-shadow: 0 4px 20px rgba(220, 38, 38, 0.15) !important;
+}
+
+.card:hover,
+.dashboard-card:hover,
+[class*="-card"]:not(.floating-card):hover {
+  box-shadow: 0 8px 30px rgba(220, 38, 38, 0.25) !important;
+  border-color: rgba(220, 38, 38, 0.5) !important;
+  transform: translateY(-2px);
+}
+
+/* ============================
+   Text Colors
+   ============================ */
+h1, h2, h3, h4, h5, h6,
+.title,
+.heading,
+.header-text {
+  color: #FFFFFF !important;
+}
+
+p, span, div,
+.text,
+.description,
+.subtitle {
+  color: #E5E5E5 !important;
+}
+
+.text-muted,
+.muted,
+.secondary-text {
+  color: #9CA3AF !important;
+}
+
+/* ============================
+   Buttons & CTAs
+   ============================ */
+.btn,
+button,
+.button,
+[class*="btn-"],
+[class*="-btn"],
+.submit-btn,
+.action-btn {
+  background: linear-gradient(135deg, #DC2626 0%, #991B1B 100%) !important;
+  color: white !important;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3) !important;
+  transition: all 0.3s ease !important;
+}
+
+.btn:hover,
+button:hover,
+[class*="btn-"]:hover,
+[class*="-btn"]:hover {
+  background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 25px rgba(220, 38, 38, 0.4) !important;
+}
+
+/* Secondary/Outline Buttons */
+.btn-outline,
+.btn-secondary,
+[class*="outline"] {
+  background: transparent !important;
+  border: 2px solid #DC2626 !important;
+  color: #DC2626 !important;
+}
+
+.btn-outline:hover,
+.btn-secondary:hover {
+  background: rgba(220, 38, 38, 0.1) !important;
+  color: #EF4444 !important;
+  border-color: #EF4444 !important;
+}
+
+/* ============================
+   Form Inputs
+   ============================ */
+input,
+textarea,
+select,
+.form-control,
+.form-input,
+[class*="input"] {
+  background: rgba(0, 0, 0, 0.5) !important;
+  border: 2px solid rgba(220, 38, 38, 0.3) !important;
+  color: #FFFFFF !important;
+  border-radius: 8px !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+.form-control:focus,
+.form-input:focus {
+  background: rgba(26, 26, 26, 0.8) !important;
+  border-color: #DC2626 !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2) !important;
+  outline: none !important;
+}
+
+input::placeholder,
+textarea::placeholder,
+select::placeholder {
+  color: #9CA3AF !important;
+}
+
+/* ============================
+   Labels & Form Text
+   ============================ */
+label,
+.form-label,
+.input-label {
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+}
+
+/* ============================
+   Tables
+   ============================ */
+table,
+.table,
+[class*="table"] {
+  background: #1a1a1a !important;
+  color: #FFFFFF !important;
+}
+
+thead,
+.table-header,
+th {
+  background: rgba(220, 38, 38, 0.2) !important;
+  color: #FFFFFF !important;
+  border-color: rgba(220, 38, 38, 0.3) !important;
+}
+
+tbody tr,
+.table-row {
+  border-color: rgba(220, 38, 38, 0.1) !important;
+}
+
+tbody tr:hover,
+.table-row:hover {
+  background: rgba(220, 38, 38, 0.1) !important;
+}
+
+td {
+  color: #E5E5E5 !important;
+  border-color: rgba(220, 38, 38, 0.1) !important;
+}
+
+/* ============================
+   Dashboard Specific
+   ============================ */
+.dashboard,
+.dashboard-page,
+[class*="dashboard"] {
+  background: #000000 !important;
+}
+
+.sidebar,
+.side-nav,
+[class*="sidebar"] {
+  background: linear-gradient(180deg, #1a1a1a 0%, #0a0a0a 100%) !important;
+  border-right: 1px solid rgba(220, 38, 38, 0.2) !important;
+}
+
+.topbar,
+.top-bar,
+.navbar-dashboard {
+  background: #1a1a1a !important;
+  border-bottom: 1px solid rgba(220, 38, 38, 0.3) !important;
+}
+
+/* ============================
+   Status Badges
+   ============================ */
+.badge,
+.status-badge,
+[class*="badge"] {
+  border-radius: 20px !important;
+  padding: 0.4rem 1rem !important;
+  font-weight: 600 !important;
+}
+
+.status-pending,
+.badge-pending {
+  background: rgba(251, 191, 36, 0.2) !important;
+  color: #FCD34D !important;
+  border: 1px solid rgba(251, 191, 36, 0.4) !important;
+}
+
+.status-confirmed,
+.badge-confirmed {
+  background: rgba(59, 130, 246, 0.2) !important;
+  color: #60A5FA !important;
+  border: 1px solid rgba(59, 130, 246, 0.4) !important;
+}
+
+.status-completed,
+.badge-completed {
+  background: rgba(16, 185, 129, 0.2) !important;
+  color: #34D399 !important;
+  border: 1px solid rgba(16, 185, 129, 0.4) !important;
+}
+
+.status-cancelled,
+.badge-cancelled {
+  background: rgba(239, 68, 68, 0.2) !important;
+  color: #F87171 !important;
+  border: 1px solid rgba(239, 68, 68, 0.4) !important;
+}
+
+/* ============================
+   Modals & Dialogs
+   ============================ */
+.modal,
+.dialog,
+.popup,
+[class*="modal"] {
+  background: #1a1a1a !important;
+  border: 1px solid rgba(220, 38, 38, 0.3) !important;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8) !important;
+}
+
+.modal-header,
+.dialog-header {
+  background: #1a1a1a !important;
+  border-bottom: 1px solid rgba(220, 38, 38, 0.2) !important;
+  color: #FFFFFF !important;
+}
+
+.modal-overlay,
+.backdrop {
+  background: rgba(0, 0, 0, 0.85) !important;
+  backdrop-filter: blur(5px) !important;
+}
+
+/* ============================
+   Lists & List Items
+   ============================ */
+ul, ol, li {
+  color: #E5E5E5 !important;
+}
+
+.list-group-item,
+[class*="list-item"] {
+  background: #1a1a1a !important;
+  border-color: rgba(220, 38, 38, 0.2) !important;
+  color: #E5E5E5 !important;
+}
+
+.list-group-item:hover {
+  background: rgba(220, 38, 38, 0.1) !important;
+}
+
+/* ============================
+   Links
+   ============================ */
+a {
+  color: #DC2626 !important;
+  transition: color 0.3s ease !important;
+}
+
+a:hover {
+  color: #EF4444 !important;
+}
+
+/* ============================
+   Dividers & Borders
+   ============================ */
+hr,
+.divider,
+.separator {
+  border-color: rgba(220, 38, 38, 0.3) !important;
+}
+
+/* ============================
+   Icons & Icon Containers
+   ============================ */
+.icon,
+.icon-wrapper,
+[class*="icon"] svg {
+  color: #FFFFFF !important;
+}
+
+.icon-bg,
+.icon-container {
+  background: linear-gradient(135deg, #DC2626, #991B1B) !important;
+  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.4) !important;
+}
+
+/* ============================
+   Alerts & Notifications
+   ============================ */
+.alert,
+.notification,
+[class*="alert"] {
+  background: rgba(220, 38, 38, 0.1) !important;
+  border: 1px solid rgba(220, 38, 38, 0.3) !important;
+  color: #FFFFFF !important;
+}
+
+.alert-success {
+  background: rgba(16, 185, 129, 0.1) !important;
+  border-color: rgba(16, 185, 129, 0.3) !important;
+  color: #34D399 !important;
+}
+
+.alert-danger,
+.alert-error {
+  background: rgba(239, 68, 68, 0.1) !important;
+  border-color: rgba(239, 68, 68, 0.3) !important;
+  color: #F87171 !important;
+}
+
+.alert-warning {
+  background: rgba(251, 191, 36, 0.1) !important;
+  border-color: rgba(251, 191, 36, 0.3) !important;
+  color: #FCD34D !important;
+}
+
+.alert-info {
+  background: rgba(59, 130, 246, 0.1) !important;
+  border-color: rgba(59, 130, 246, 0.3) !important;
+  color: #60A5FA !important;
+}
+
+/* ============================
+   Empty States
+   ============================ */
+.empty-state,
+.no-data,
+[class*="empty"] {
+  background: rgba(220, 38, 38, 0.05) !important;
+  border: 2px dashed rgba(220, 38, 38, 0.3) !important;
+  color: #9CA3AF !important;
+}
+
+/* ============================
+   Loading States
+   ============================ */
+.spinner,
+.loader,
+[class*="loading"] {
+  border-color: rgba(220, 38, 38, 0.3) !important;
+  border-top-color: #DC2626 !important;
+}
+
+/* ============================
+   Scrollbars (Webkit)
+   ============================ */
+::-webkit-scrollbar {
+  width: 10px !important;
+  height: 10px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000 !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #DC2626, #991B1B) !important;
+  border-radius: 5px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #EF4444, #DC2626) !important;
+}
+
+/* ============================
+   Gradients & Special Effects
+   ============================ */
+.gradient-text {
+  background: linear-gradient(135deg, #DC2626, #EF4444);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, #DC2626 0%, #991B1B 100%) !important;
+}
+
+/* ============================
+   Navbar & Footer
+   ============================ */
+nav,
+.navbar,
+header {
+  background: rgba(0, 0, 0, 0.95) !important;
+  border-bottom: 1px solid rgba(220, 38, 38, 0.2) !important;
+}
+
+footer {
+  background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%) !important;
+  border-top: 1px solid rgba(220, 38, 38, 0.2) !important;
+}
+
+/* ============================
+   Specific Component Overrides
+   ============================ */
+.stat-value {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+
+.stat-title {
+  color: #E5E5E5 !important;
+}
+
+.appointment-header {
+  border-bottom: 1px solid rgba(220, 38, 38, 0.2) !important;
+}
+
+.patient-info h4,
+.doctor-info h4 {
+  color: #FFFFFF !important;
+}
+
+.patient-info p,
+.doctor-info p {
+  color: #9CA3AF !important;
+}
+
+.detail-item {
+  color: #E5E5E5 !important;
+}
+
+.welcome-section h2 {
+  color: #FFFFFF !important;
+}
+
+.welcome-section p {
+  color: #E5E5E5 !important;
+}
+
+.section-header,
+.section-title,
+.appointments-section h3 {
+  color: #FFFFFF !important;
+}
+
+/* ============================
+   Hero Section
+   ============================ */
+.hero,
+.hero-section,
+[class*="hero"] {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%) !important;
+}
+
+/* ============================
+   Service & Feature Cards
+   ============================ */
+.service-card,
+.feature-card {
+  background: #1a1a1a !important;
+  border: 1px solid rgba(220, 38, 38, 0.3) !important;
+}
+
+.service-card:hover,
+.feature-card:hover {
+  border-color: #DC2626 !important;
+  box-shadow: 0 8px 30px rgba(220, 38, 38, 0.3) !important;
+}
+
+/* ============================
+   Doctor & Hospital Images
+   ============================ */
+.doctor-image,
+.hospital-image,
+[class*="-image"] img {
+  border: 2px solid rgba(220, 38, 38, 0.3) !important;
+  border-radius: 12px !important;
+}
+
+.doctor-avatar,
+.user-avatar {
+  border: 2px solid #DC2626 !important;
+}
+
+/* ============================
+   Ensure White Text for Buttons
+   ============================ */
+.btn span,
+button span,
+.submit-btn span {
+  color: white !important;
+}
+
+/* ============================
+   Select Dropdowns
+   ============================ */
+select option {
+  background: #1a1a1a !important;
+  color: #FFFFFF !important;
+}
+
+/* ============================
+   Disabled States
+   ============================ */
+input:disabled,
+button:disabled,
+select:disabled,
+textarea:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+}
+
+/* ============================
+   Focus for Accessibility
+   ============================ */
+*:focus-visible {
+  outline: 2px solid #DC2626 !important;
+  outline-offset: 2px !important;
+}
+
+/* ============================
+   Print Media
+   ============================ */
+@media print {
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}

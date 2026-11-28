@@ -1,0 +1,4 @@
+Fetching from: http://localhost:5000/api/users/doctors/693b3137dec280ad268a885e
+Error: Error
+Fetching from: http://localhost:5000/api/users/doctors/693b3137dec280ad268a885e
+Error: Error

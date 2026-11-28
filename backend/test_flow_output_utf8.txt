@@ -1,0 +1,9 @@
+--- STARTING APPOINTMENT FLOW TEST ---
+1. Admin Registered & Logged In
+2. Hospital Created: Test Hospital 1771012634993 (698f821cd8220c6dbb99d587)
+3. Doctor Registered with Hospital
+4. VERIFIED: Doctor correctly fetched from /users/doctors/hospital/:id
+5. Patient Registered & Logged In
+6. Appointment Booked: 698f821fd8220c6dbb99d594
+ERROR: --- TEST FAILED ---
+ERROR: Error: Appointment NOT linked to logged-in user! Expected 698f821ed8220c6dbb99d58f, got null

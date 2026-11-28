@@ -1,0 +1,290 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good afternoon", "Good evening", "Is anyone there?", "Greetings"
+      ],
+      "responses": [
+        "Hello! Welcome to MediSphere. How can I assist you today?",
+        "Hi there! I'm here to help you with your healthcare needs.",
+        "Greetings! How may I help you with MediSphere services?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you later", "Take care", "Thanks, bye", "Exit"
+      ],
+      "responses": [
+        "Goodbye! Take care and stay healthy!",
+        "See you later! Don't hesitate to reach out if you need assistance.",
+        "Thank you for using MediSphere. Have a great day!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks", "Thank you", "That's helpful", "Thanks a lot", "I appreciate it"
+      ],
+      "responses": [
+        "You're welcome! Happy to help!",
+        "My pleasure! Let me know if you need anything else.",
+        "Glad I could assist you!"
+      ]
+    },
+    {
+      "tag": "services",
+      "patterns": [
+        "What services do you offer?", "What can you do?", "How can you help me?", "What are your services?", "Tell me about your services"
+      ],
+      "responses": [
+        "MediSphere offers comprehensive healthcare management including patient records management, appointment scheduling, medical history tracking, and multi-hospital coordination.",
+        "We provide secure patient data management, appointment booking, medical records access, and seamless coordination between multiple hospitals."
+      ]
+    },
+    {
+      "tag": "common_flu",
+      "patterns": [
+        "I have the flu", "symptoms of flu", "I feel like I have influenza", "body ache and fever", "what do do for flu"
+      ],
+      "responses": [
+        "For common flu, get plenty of rest and drink fluids. You can take over-the-counter medication like Paracetamol for fever. If symptoms persist for more than 3 days, please see a doctor."
+      ]
+    },
+    {
+      "tag": "common_cold",
+      "patterns": [
+        "I have a cold", "runny nose", "sneezing", "stuffy nose", "sore throat"
+      ],
+      "responses": [
+        "It sounds like a common cold. Rest, drink plenty of fluids, and try over-the-counter decongestants. If symptoms last more than 10 days or fever develops, see a doctor."
+      ]
+    },
+    {
+      "tag": "fever",
+      "patterns": [
+        "I have a fever", "high temperature", "I feel hot", "running a temperature"
+      ],
+      "responses": [
+        "Monitor your temperature. If it exceeds 39°C (102°F) or lasts more than 3 days, see a doctor. Stay hydrated and rest. You can take Paracetamol to lower the temperature."
+      ]
+    },
+    {
+      "tag": "headache",
+      "patterns": [
+        "I have a headache", "my head hurts", "migraine", "severe headache", "throbbing head"
+      ],
+      "responses": [
+        "For a headache, try resting in a quiet, dark room and drinking water. Over-the-counter pain relievers (like Ibuprofen or Paracetamol) can help. If the pain is sudden and extremely severe, seek emergency care."
+      ]
+    },
+    {
+      "tag": "stomach_pain",
+      "patterns": [
+        "stomach ache", "my tummy hurts", "abdominal pain", "stomach cramps", "food poisoning"
+      ],
+      "responses": [
+        "Stomach pain can have many causes. Avoid solid foods for a few hours and sip water or ginger tea. If the pain is severe or accompanied by vomiting/blood, visit the ER."
+      ]
+    },
+    {
+      "tag": "cuts_wounds",
+      "patterns": [
+        "I cut my finger", "how to treat a cut", "bleeding from a wound", "scratched myself", "first aid for cuts"
+      ],
+      "responses": [
+        "For minor cuts: 1. Wash your hands. 2. Stop the bleeding with gentle pressure. 3. Clean the wound with water. 4. Apply an antibiotic ointment and a bandage. If the cut is deep or won't stop bleeding, go to a hospital."
+      ]
+    },
+    {
+      "tag": "burns",
+      "patterns": [
+        "I burned my hand", "treating a burn", "scalded skin", "first aid for burns", "touched something hot"
+      ],
+      "responses": [
+        "For minor burns: 1. Hold the burned area under cool (not cold) running water for 10-15 minutes. 2. Remove rings or tight items. 3. Apply aloe vera lotion. DO NOT use ice or butter. If blisters form, do not break them."
+      ]
+    },
+    {
+      "tag": "nosebleed",
+      "patterns": [
+        "Nose is bleeding", "how to stop nosebleed", "nose bleed help", "blood from nose"
+      ],
+      "responses": [
+        "Sit down and lean slightly FORWARD (not backward). Pinch the soft part of your nose just below the bridge for 10-15 minutes. Breathe through your mouth. If bleeding persists for over 20 minutes, seek medical help."
+      ]
+    },
+    {
+      "tag": "choking",
+      "patterns": [
+        "Choking", "someone is choking", "can't breathe something stuck", "food stuck in throat"
+      ],
+      "responses": [
+        "CRITICAL: If the person cannot speak, cough, or breathe: 1. Stand behind them. 2. Wrap arms around their waist. 3. Make a fist above the navel. 4. Thrust inward and upward (Heimlich maneuver). Call emergency services immediately."
+      ]
+    },
+    {
+      "tag": "cpr_advice",
+      "patterns": [
+        "How to do CPR", "person not breathing", "unconscious person", "no pulse"
+      ],
+      "responses": [
+        "EMERGENCY: Call 112/911 immediately. If trained: Place hands in center of chest. Push hard and fast (100-120 beats per minute). Continue until help arrives. If untrained, provide Hands-Only CPR."
+      ]
+    },
+    {
+      "tag": "sprain",
+      "patterns": [
+        "Sprained ankle", "twisted wrist", "muscle pull", "swollen ankle", "sprain treatment"
+      ],
+      "responses": [
+        "Use the R.I.C.E method: Rest the limb, Ice it for 20 minutes, Compress with a bandage, and Elevate the injury above heart level. If pain is severe, get an X-ray."
+      ]
+    },
+    {
+      "tag": "dehydration",
+      "patterns": [
+        "signs of dehydration", "feeling dizzy and thirsty", "dry mouth", "haven't drunk water"
+      ],
+      "responses": [
+        "Drink water or an oral rehydration solution (ORS) immediately in small sips. If you feel dizzy, confused, or haven't urinated in hours, seek medical attention."
+      ]
+    },
+    {
+      "tag": "appointment",
+      "patterns": [
+        "I need an appointment", "Book an appointment", "Schedule a visit", "Can I see a doctor?", "How do I book an appointment?"
+      ],
+      "responses": [
+        "To book an appointment, please log in to your account and navigate to the Appointments section. You can select your preferred hospital, doctor, date, and time."
+      ]
+    },
+    {
+      "tag": "medical_records",
+      "patterns": [
+        "How can I access my medical records?", "View my medical history", "Where are my reports?", "Medical records access"
+      ],
+      "responses": [
+        "Your medical records are securely stored in your MediSphere account. Log in and navigate to the Medical Records section to view your complete medical history."
+      ]
+    },
+    {
+      "tag": "hospitals",
+      "patterns": [
+        "Which hospitals are available?", "List of hospitals", "Show me hospitals", "What hospitals can I visit?"
+      ],
+      "responses": [
+        "MediSphere connects multiple hospitals in a unified network. You can view all available hospitals in your area by visiting the Hospitals page on our platform."
+      ]
+    },
+    {
+      "tag": "emergency",
+      "patterns": [
+        "Emergency", "I need urgent help", "Medical emergency", "Urgent care", "Heart attack"
+      ],
+      "responses": [
+        "For medical emergencies, please call emergency services immediately (112 or 911). MediSphere is for non-emergency healthcare management. Go to the nearest ER immediately."
+      ]
+    },
+    {
+      "tag": "symptoms_general",
+      "patterns": [
+        "I'm feeling sick", "Health symptoms", "Not feeling well", "I feel weird"
+      ],
+      "responses": [
+        "I'm not a doctor. If you are feeling unwell, please book an appointment through MediSphere. For urgent symptoms, visit the nearest hospital."
+      ]
+    },
+    {
+      "tag": "registration",
+      "patterns": [
+        "How do I register?", "Create an account", "Sign up", "New user registration"
+      ],
+      "responses": [
+        "To register on MediSphere, click on the 'Sign Up' button on our homepage. Fill in your details to create an account."
+      ]
+    },
+    {
+      "tag": "login_help",
+      "patterns": [
+        "Can't log in", "Forgot password", "Login issues", "Reset password"
+      ],
+      "responses": [
+        "If you're having trouble logging in, click on 'Forgot Password' on the login page to receive a reset link via email."
+      ]
+    },
+    {
+      "tag": "privacy",
+      "patterns": [
+        "Is my data safe?", "Data privacy", "Security", "How secure is my information?"
+      ],
+      "responses": [
+        "MediSphere takes data privacy very seriously. All patient data is encrypted and accessible only to authorized professionals."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "Contact support", "How can I reach you?", "Customer service", "Help desk"
+      ],
+      "responses": [
+        "You can reach our support team through the Contact page on our website, or email us at support@medisphere.com."
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "What are your hours?", "When are you open?", "Operating hours"
+      ],
+      "responses": [
+        "The MediSphere platform is available 24/7. Hospital operating hours may vary, so please check with the specific hospital."
+      ]
+    },
+    {
+      "tag": "doctors",
+      "patterns": [
+        "Find a doctor", "List of doctors", "Specialist doctors", "Which doctors are available?"
+      ],
+      "responses": [
+        "You can find doctors by logging into your MediSphere account and browsing the Doctors section. Filter by specialty or hospital."
+      ]
+    },
+    {
+      "tag": "prescription",
+      "patterns": [
+        "View my prescriptions", "Prescription history", "Medicine prescribed", "Get prescription"
+      ],
+      "responses": [
+        "Your prescription history is available in the Medical Records section of your account."
+      ]
+    },
+    {
+      "tag": "test_results",
+      "patterns": [
+        "Lab results", "Test reports", "Blood test results", "Diagnostic reports"
+      ],
+      "responses": [
+        "Your test results are uploaded to your Medical Records section. Log in to view them."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "Payment methods", "How do I pay?", "Billing", "Invoice"
+      ],
+      "responses": [
+        "Payment and billing are managed by individual hospitals. Please contact the hospital's billing department directly."
+      ]
+    },
+    {
+      "tag": "cancel_appointment",
+      "patterns": [
+        "Cancel appointment", "Reschedule appointment", "Change appointment", "Modify booking"
+      ],
+      "responses": [
+        "To cancel or reschedule, log in to your account, go to Appointments, and select the booking you wish to modify."
+      ]
+    }
+  ]
+}
